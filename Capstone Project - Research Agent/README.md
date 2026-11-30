@@ -85,7 +85,9 @@ The full results are in `evaluation/` and in `docs/`.
 - Read more kinds of pages (PubMed Central) and use the search snippet when a page returns 403.
 - Add more domains to the source classifier and collect more star ratings.
 
-## Repository structure
+## Repository structure and link
+
+https://github.com/JorgeFPegueroSolis/FN_JorgePeguero_ITAI2376
 
 ```
 FN_Code_JorgePeguero_Group_ITAI2376/
